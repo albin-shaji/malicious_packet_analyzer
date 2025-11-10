@@ -1,0 +1,7 @@
+streamlit
+scapy
+pandas
+joblib
+plotly
+scikit-learn
+Flask
